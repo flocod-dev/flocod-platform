@@ -1,0 +1,19 @@
+* @flocod-dev
+# Roadmap
+
+Flocod is developed iteratively. Scope may change as architecture stabilizes.
+
+## Now
+- Monorepo scaffolding
+- Package boundaries (core/workflow/sdk)
+- Documentation structure
+
+## Next
+- API service skeleton
+- Workflow runner foundations
+- Minimal SDK surface (stable)
+
+## Later
+- Integrations
+- Collaboration primitives
+- Hosting & deployment options

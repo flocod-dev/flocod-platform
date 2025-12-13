@@ -1,0 +1,12 @@
+{
+  "name": "@flocod/workflow",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node -e \"console.log('workflow dev placeholder')\"",
+    "build": "node -e \"console.log('workflow build placeholder')\"",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "node -e \"console.log('workflow lint placeholder')\""
+  }
+}

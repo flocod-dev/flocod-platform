@@ -1,0 +1,13 @@
+{
+  "name": "flocod-platform",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "pnpm -r dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "format": "prettier . --check",
+    "format:fix": "prettier . --write"
+  }
+}
